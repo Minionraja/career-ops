@@ -1,0 +1,8345 @@
+[
+{
+"name": "Uniphore",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "uniphore.com",
+"careers_url": "https://www.uniphore.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Freshworks",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"lever:freshworks",
+"smartrecruiters:freshworks",
+"workable:freshworks",
+"smartrecruiters:Freshworks"
+],
+"domain": "freshworks.com",
+"careers_url": "https://www.freshworks.com/company/careers/",
+"other_ats": null,
+"jobs": 50
+},
+{
+"name": "Agilisium",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:agilisium"
+],
+"domain": "agilisium.com",
+"careers_url": "https://agilisium.com/careers",
+"other_ats": "zoho recruit",
+"jobs": 0
+},
+{
+"name": "Chargebee",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:chargebee"
+],
+"domain": "chargebee.com",
+"careers_url": "https://chargebee.com/company/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Kissflow",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:kissflow"
+],
+"domain": "kissflow.com",
+"careers_url": "https://careers.kissflow.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Zoho",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:zoho"
+],
+"domain": "zoho.com",
+"careers_url": "https://zoho.com/careers",
+"other_ats": "zoho recruit",
+"jobs": 0
+},
+{
+"name": "ZoomInfo",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:zoominfo",
+"workable:zoominfo"
+],
+"domain": "zoominfo.com",
+"careers_url": "https://www.zoominfo.com/careers",
+"other_ats": null,
+"jobs": 29
+},
+{
+"name": "Sprinklr",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:sprinklr"
+],
+"domain": "sprinklr.com",
+"careers_url": "https://sprinklr.com/careers/",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "CSS Corp",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:css",
+"workable:css"
+],
+"domain": "css.io",
+"careers_url": "https://css.io/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Tiger Analytics",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:tigeranalytics"
+],
+"domain": "tigeranalytics.com",
+"careers_url": "https://tigeranalytics.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Ramco Systems",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:ramco"
+],
+"domain": "ramco.com",
+"careers_url": "https://www.ramco.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Zendesk",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:zendesk"
+],
+"domain": "zendesk.com",
+"careers_url": "https://zendesk.com/careers",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "Atlan",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"ashby:atlan",
+"workable:atlan"
+],
+"domain": "atlan.com",
+"careers_url": "https://atlan.com/careers/",
+"other_ats": null,
+"jobs": 5
+},
+{
+"name": "Gupshup",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:gupshup"
+],
+"domain": "gupshup.in",
+"careers_url": "https://gupshup.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Hexaware",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:hexaware"
+],
+"domain": "hexaware.com",
+"careers_url": "https://jobs.hexaware.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Cognizant",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:cognizant"
+],
+"domain": "cognizant.com",
+"careers_url": "https://cognizant.com/nl/en/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Bahwan Cybertek",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:bahwancybertek"
+],
+"domain": "bahwancybertek.com",
+"careers_url": "https://bahwancybertek.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Zuora",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:zuora",
+"workable:zuora"
+],
+"domain": "zuora.com",
+"careers_url": "https://zuora.com/careers",
+"other_ats": null,
+"jobs": 15
+},
+{
+"name": "Aspire Systems",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:aspire"
+],
+"domain": "aspire.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Kovai.co",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"smartrecruiters:kovaico"
+],
+"domain": "kovai.co",
+"careers_url": "https://www.kovai.co/careers/",
+"other_ats": null,
+"jobs": 4
+},
+{
+"name": "LatentView",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "FourKites",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:fourkites",
+"workable:fourkites"
+],
+"domain": "fourkites.com",
+"careers_url": "https://fourkites.com/careers",
+"other_ats": null,
+"jobs": 12
+},
+{
+"name": "Zifo",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:zifo"
+],
+"domain": "zifo.com",
+"careers_url": "https://careers.zifo.com/",
+"other_ats": null,
+"jobs": 9
+},
+{
+"name": "Virtusa",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:virtusa"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Wizcommerce",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "wizcommerce.com",
+"careers_url": "https://wizcommerce.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Verizon",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:verizon"
+],
+"domain": "verizon.com",
+"careers_url": "https://mycareer.verizon.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "GoFrugal",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "gofrugal.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Zeta",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"lever:zeta",
+"workable:zeta"
+],
+"domain": "zeta.in",
+"careers_url": "https://zeta.in/us/company/careers/",
+"other_ats": null,
+"jobs": 26
+},
+{
+"name": "Ideas2IT",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:ideas2it"
+],
+"domain": "ideas2it.com",
+"careers_url": "https://ideas2it.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Springworks",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:springworks"
+],
+"domain": "springworks.in",
+"careers_url": "https://springworks.goodfit.so/careers/springworks",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Indium Software",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:indium-software"
+],
+"domain": "indiumsoftware.com",
+"careers_url": "https://www.indium.tech/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Tessolve",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "tessolve.com",
+"careers_url": "http://careers.tessolve.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Paycor",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:paycor"
+],
+"domain": "paycor.com",
+"careers_url": "https://www.paycor.com/hcm-software/talent-development/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Mphasis",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:mphasis"
+],
+"domain": "mphasis.com",
+"careers_url": "https://careers.mphasis.com/home.html",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Mad Street Den",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:mad"
+],
+"domain": "madstreetden.com",
+"careers_url": "https://madstreetden.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Brillio",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:brillio"
+],
+"domain": "brillio.com",
+"careers_url": "https://careers.brillio.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Saksoft",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:saksoft"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Capgemini",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "capgemini.com",
+"careers_url": "https://www.capgemini.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Ascendion",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:ascendion"
+],
+"domain": "ascendion.com",
+"careers_url": "https://ascendion.com/who-we-are/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "PayPal",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:paypal"
+],
+"domain": "paypal.ai",
+"careers_url": "https://careers.pypl.com/home/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Deloitte",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "deloitte.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "KPMG",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"lever:kpmg"
+],
+"domain": "kpmg.com",
+"careers_url": "https://kpmg.com/xx/en/careers.html",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "DXC",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "dxc.com",
+"careers_url": "https://careers.dxc.com/",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "Wipro",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "wipro.com",
+"careers_url": "https://careers.wipro.com",
+"other_ats": "successfactors",
+"jobs": 0
+},
+{
+"name": "Citi",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "citi.com",
+"careers_url": "https://citi.com/careers",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "Dassault Systemes",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "dassaultsystemes.com",
+"careers_url": "https://www.3ds.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "HSBC",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "hsbc.com",
+"careers_url": "https://hsbc.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "HCL",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "hcl.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Barclays",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "barclays.com",
+"careers_url": "https://barclays.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Sutherland",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"smartrecruiters:sutherland",
+"workable:sutherland"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 65
+},
+{
+"name": "JPMorgan",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "jpmorgan.com",
+"careers_url": "https://www.jpmorganchase.com/careers",
+"other_ats": "oracle hcm",
+"jobs": 0
+},
+{
+"name": "Sify",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Microsoft",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "microsoft.com",
+"careers_url": "https://careers.microsoft.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Accenture",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "accenture.co",
+"careers_url": "https://accenture.co/co-es/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Amazon",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "amazon.com",
+"careers_url": "https://amazon.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Bosch",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "bosch.com",
+"careers_url": "https://bosch.com/careers/career-opportunities/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Nokia",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "nokia.com",
+"careers_url": "https://nokia.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "SAP",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "sap.com",
+"careers_url": "https://jobs.sap.com/?utm_source=CareerSite&amp;utm_campaign=CorpSite_FT",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Infosys",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Siemens",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "siemens.com",
+"careers_url": "https://siemens.com/en-us/company/jobs/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Fidelity",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Infosys BPM",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:infosys-bpm"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Tech Mahindra",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "techmahindra.com",
+"careers_url": "https://techmahindra.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Dell",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "dell.com",
+"careers_url": "https://dell.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Honeywell",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "honeywell.com",
+"careers_url": "https://honeywell.com/us/en/careers",
+"other_ats": "oracle hcm",
+"jobs": 0
+},
+{
+"name": "Societe Generale",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "societegenerale.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Hyundai",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "hyundai.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Polaris Consulting",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:polaris",
+"workable:polaris"
+],
+"domain": "polaris-consulting.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Kotak",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "kotak.com",
+"careers_url": "https://kotak.com/en/about-us/careers.html",
+"other_ats": "oracle hcm",
+"jobs": 0
+},
+{
+"name": "Oracle",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "oracle.ai",
+"careers_url": "https://oracle.ai/corporate/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Standard Chartered",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "standardchartered.com",
+"careers_url": "https://www.standardchartered.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "TVS Motor",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "tvsmotor.com",
+"careers_url": "https://tvsmotor.com/About-Us/Careers/Overview",
+"other_ats": "darwinbox",
+"jobs": 0
+},
+{
+"name": "Pearson",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "pearson.com",
+"careers_url": "https://pearson.jobs/",
+"other_ats": "oracle hcm",
+"jobs": 0
+},
+{
+"name": "Muthoot",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "muthoot.com",
+"careers_url": "https://muthoot.com/careers/opportunities",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Intellect Design Arena",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"workable:intellect-design-arena"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Walmart Global Tech",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Bajaj Finserv",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "bajajfinserv.in",
+"careers_url": "https://bajajfinserv.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Caterpillar",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Springer Nature",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"smartrecruiters:springernature"
+],
+"domain": "springernature.com",
+"careers_url": "https://springernature.com/gp/group/careers",
+"other_ats": "workday",
+"jobs": 6
+},
+{
+"name": "Ford Business Solutions",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Elsevier",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:elsevier"
+],
+"domain": "elsevier.io",
+"careers_url": null,
+"other_ats": null,
+"jobs": 3
+},
+{
+"name": "Royal Enfield",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "royalenfield.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "McGraw Hill",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "mcgrawhill.com",
+"careers_url": "https://www.mheducation.com/highered/discipline/career-development.html",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Visa",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "visa.com",
+"careers_url": "https://visa.com/careers",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "Cisco",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Cars24",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"smartrecruiters:cars24"
+],
+"domain": "cars24.com",
+"careers_url": "https://careers.cars24.com/",
+"other_ats": null,
+"jobs": 1
+},
+{
+"name": "Bounce",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"ashby:bounce"
+],
+"domain": "bounce.com",
+"careers_url": "https://bounce.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Sun TV",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "suntv.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "PhonePe",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "phonepe.com",
+"careers_url": "https://phonepe.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Meesho",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"lever:meesho"
+],
+"domain": "meesho.in",
+"careers_url": "https://meesho.in/careers",
+"other_ats": null,
+"jobs": 63
+},
+{
+"name": "Razorpay",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:razorpaysoftwareprivatelimited"
+],
+"domain": "razorpay.com",
+"careers_url": "https://razorpay.com/jobs/",
+"other_ats": null,
+"jobs": 22
+},
+{
+"name": "Zomato",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "zomato.com",
+"careers_url": "https://zomato.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Juspay",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "juspay.in",
+"careers_url": "https://juspay.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Apollo Hospitals",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:apollo",
+"ashby:apollo"
+],
+"domain": "apollohospitals.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 18
+},
+{
+"name": "Cashfree",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "cashfree.com",
+"careers_url": "https://www.cashfree.com/about-us/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Ather Energy",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "atherenergy.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Thomson Reuters",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "thomsonreuters.com",
+"careers_url": "https://www.thomsonreuters.com/en/careers",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "Setu",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "setu.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Schneider Electric",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Zebra Technologies",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "zebra.com",
+"careers_url": "https://zebra.com/gb/en/about-zebra/careers.html",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Navi",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"ashby:navi"
+],
+"domain": "navi.io",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "CRED",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"lever:cred"
+],
+"domain": "cred.ai",
+"careers_url": null,
+"other_ats": null,
+"jobs": 13
+},
+{
+"name": "Equitas",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "equitas.ai",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "BNY Mellon",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Dream11",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "dream11.com",
+"careers_url": "https://dream11.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Mobikwik",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "mobikwik.com",
+"careers_url": "https://mobikwik.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "State Street",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Pine Labs",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:pine"
+],
+"domain": "pinelabs.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Simplilearn",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "simplilearn.com",
+"careers_url": "https://www.simplilearn.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Lenskart",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Coursera",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:coursera"
+],
+"domain": "coursera.com",
+"careers_url": "https://www.coursera.org/resources/career-quiz",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "upGrad",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "upgrad.com",
+"careers_url": "https://upgrad.com/careers",
+"other_ats": "darwinbox",
+"jobs": 0
+},
+{
+"name": "Paytm",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"lever:paytm"
+],
+"domain": "paytm.com",
+"careers_url": "https://paytm.com/careers/",
+"other_ats": null,
+"jobs": 158
+},
+{
+"name": "Groww",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:groww"
+],
+"domain": "groww.in",
+"careers_url": "https://groww.in/careers",
+"other_ats": null,
+"jobs": 10
+},
+{
+"name": "Postman",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "postman.com",
+"careers_url": "https://postman.com/company/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Vedantu",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "vedantu.com",
+"careers_url": "https://www.vedantu.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Murugappa",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Ashok Leyland",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Slice",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:slice"
+],
+"domain": "slice.ai",
+"careers_url": "https://slice.ai/careers/",
+"other_ats": null,
+"jobs": 3
+},
+{
+"name": "Udemy",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "WebEngage",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "webengage.com",
+"careers_url": "https://webengage.com/current-openings/",
+"other_ats": "keka",
+"jobs": 0
+},
+{
+"name": "BrowserStack",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "browserstack.com",
+"careers_url": "https://browserstack.com/careers",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "CleverTap",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "clevertap.com",
+"careers_url": "https://clevertap.com/careers/",
+"other_ats": "darwinbox",
+"jobs": 0
+},
+{
+"name": "Zenoti",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:zenoti"
+],
+"domain": "zenoti.com",
+"careers_url": "https://zenoti.com/company/careers",
+"other_ats": null,
+"jobs": 30
+},
+{
+"name": "Whatfix",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"smartrecruiters:whatfix"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 1
+},
+{
+"name": "ClearTax",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "cleartax.com",
+"careers_url": "https://cleartax.com/careers",
+"other_ats": "darwinbox",
+"jobs": 0
+},
+{
+"name": "Swiggy",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"smartrecruiters:swiggy"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 100
+},
+{
+"name": "Thoughtworks",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"ashby:thoughtworks"
+],
+"domain": "thoughtworks.com",
+"careers_url": "https://www.thoughtworks.com/careers",
+"other_ats": null,
+"jobs": 1
+},
+{
+"name": "MoEngage",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "LeadSquared",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "leadsquared.com",
+"careers_url": "https://www.leadsquared.com/careers/",
+"other_ats": "darwinbox",
+"jobs": 0
+},
+{
+"name": "Haptik",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "haptik.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Mindtickle",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"lever:mindtickle",
+"smartrecruiters:mindtickle"
+],
+"domain": "mindtickle.com",
+"careers_url": "https://jobs.lever.co/mindtickle",
+"other_ats": null,
+"jobs": 27
+},
+{
+"name": "Exotel",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "exotel.com",
+"careers_url": "https://exotel.com/about-us/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "HashedIn",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "hashedin.com",
+"careers_url": "https://hashedin.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Sigmoid",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:sigmoid"
+],
+"domain": "sigmoid.com",
+"careers_url": "https://sigmoid.com/careers/",
+"other_ats": null,
+"jobs": 43
+},
+{
+"name": "Kaleyra",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "kaleyra.com",
+"careers_url": "https://jobs.tatacommunications.com/home",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Darwinbox",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "darwinbox.com",
+"careers_url": "https://darwinbox.com/careers",
+"other_ats": "darwinbox",
+"jobs": 0
+},
+{
+"name": "Mu Sigma",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "musigma.com",
+"careers_url": "https://musigma.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Amagi",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "amagi.com",
+"careers_url": "https://www.amagi.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Gainsight",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"ashby:gainsight",
+"smartrecruiters:gainsight"
+],
+"domain": "gainsight.com",
+"careers_url": "https://gainsight.com/company/careers/",
+"other_ats": null,
+"jobs": 24
+},
+{
+"name": "Unbxd",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "unbxd.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Urban Company",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "urban-company.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Yellow.ai",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "yellow.ai",
+"careers_url": "https://yellow.ai/career/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Vymo",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "vymo.com",
+"careers_url": "https://vymo.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Icertis",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "icertis.com",
+"careers_url": "https://icertis.com/company/careers/",
+"other_ats": "oracle hcm",
+"jobs": 0
+},
+{
+"name": "Knowlarity",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "knowlarity.com",
+"careers_url": "https://knowlarity.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Wolters Kluwer",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Druva",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:druva"
+],
+"domain": "druva.com",
+"careers_url": "https://druva.com/why-druva/explore/careers",
+"other_ats": null,
+"jobs": 8
+},
+{
+"name": "Scaler",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"ashby:scaler"
+],
+"domain": "scaler.com",
+"careers_url": "https://scaler.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Nutanix",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "nutanix.com",
+"careers_url": "https://www.nutanix.com/company/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Sumo Logic",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:sumologic"
+],
+"domain": "sumologic.com",
+"careers_url": "https://www.sumologic.com/company/careers",
+"other_ats": null,
+"jobs": 14
+},
+{
+"name": "Netcore",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Draup",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "draup.com",
+"careers_url": "https://draup.com/job-openings",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Cholamandalam",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Mastercard",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Netskope",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:netskope",
+"smartrecruiters:netskope"
+],
+"domain": "netskope.com",
+"careers_url": "https://www.netskope.com/company/careers",
+"other_ats": null,
+"jobs": 17
+},
+{
+"name": "Observe.AI",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:observeai"
+],
+"domain": "observe.ai",
+"careers_url": "https://observe.ai/careers",
+"other_ats": null,
+"jobs": 4
+},
+{
+"name": "Cohesity",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Healthifyme",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "healthifyme.com",
+"careers_url": "https://www.healthifyme.com/careers/",
+"other_ats": "darwinbox",
+"jobs": 0
+},
+{
+"name": "Signzy",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "signzy.com",
+"careers_url": "https://signzy.com/careers",
+"other_ats": "keka",
+"jobs": 0
+},
+{
+"name": "Zetwerk",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "zetwerk.com",
+"careers_url": "https://www.zetwerk.com/en-us/about-zetwerk/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Rubrik",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:rubrik"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 65
+},
+{
+"name": "Ozonetel",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Zeotap",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"recruitee:zeotap"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 2
+},
+{
+"name": "Capillary",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "capillary.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Pocket FM",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"lever:pocketfm"
+],
+"domain": "pocketfm.com",
+"careers_url": "https://pocketfm.com/careers",
+"other_ats": null,
+"jobs": 2
+},
+{
+"name": "Practo",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "practo.com",
+"careers_url": "https://practo.com/company/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Publicis Sapient",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "publicissapient.in",
+"careers_url": "https://publicissapient.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Perfios",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "perfios.com",
+"careers_url": "https://perfios.ai/careers/",
+"other_ats": "darwinbox",
+"jobs": 0
+},
+{
+"name": "Fractal",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "fractal.io",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Payoda",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "payoda.com",
+"careers_url": "https://payoda.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Digio",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "digio.com",
+"careers_url": "https://digio.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Freshdesk",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"smartrecruiters:Freshworks"
+],
+"domain": "freshdesk.com",
+"careers_url": "https://www.freshworks.com/company/careers/",
+"other_ats": null,
+"jobs": 25
+},
+{
+"name": "IDfy",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "idfy.com",
+"careers_url": "https://idfy.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Unacademy",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"smartrecruiters:unacademy"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 3
+},
+{
+"name": "Shriram",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Everstage",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "everstage.com",
+"careers_url": "https://everstage.com/careers",
+"other_ats": "freshteam",
+"jobs": 0
+},
+{
+"name": "Medtronic",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "medtronic.com",
+"careers_url": "https://medtronic.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Nykaa",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Kaleidofin",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "kaleidofin.com",
+"careers_url": "https://kaleidofin.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "OptiSol",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "optisol.io",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Sundaram Finance",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Flex",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:flex",
+"ashby:flex"
+],
+"domain": "flex.ai",
+"careers_url": "https://flex.ai/careers",
+"other_ats": null,
+"jobs": 5
+},
+{
+"name": "Coforge",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "coforge.com",
+"careers_url": "https://careers.coforge.com/coforge/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ThoughtSpot",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Zuci Systems",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "zuci.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "GE Healthcare",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "gehealthcare.com",
+"careers_url": "https://careers.gehealthcare.com/global/en",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Kaar Technologies",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "kaar.ai",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "LTIMindtree",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "ltimindtree.com",
+"careers_url": "https://www.ltm.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Philips",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Zensar",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "zensar.com",
+"careers_url": "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+"other_ats": "oracle hcm",
+"jobs": 0
+},
+{
+"name": "Genpact",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "genpact.com",
+"careers_url": "https://www.genpact.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Quest Global",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "quest.in",
+"careers_url": "https://quest.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Matrimony.com",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "matrimony.com",
+"careers_url": "https://matrimony.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Concentrix",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "concentrix.com",
+"careers_url": "https://jobs.concentrix.com/",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "NIIT",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "niit.com",
+"careers_url": "https://www.niit.com/en/learning-outsourcing/careers/working-at-niit/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Kore.ai",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"smartrecruiters:koreai"
+],
+"domain": "kore.ai",
+"careers_url": "https://www.kore.ai/careers",
+"other_ats": null,
+"jobs": 1
+},
+{
+"name": "Teleperformance",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"recruitee:teleperformance"
+],
+"domain": "teleperformance.com",
+"careers_url": "https://teleperformance.com/css/modules/CallToAction.css?v=9zyQUZyExhXVrwJVtcklljYvIZ3dSqYt-qF61Rgbljw",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Birlasoft",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "birlasoft.com",
+"careers_url": "https://birlasoft.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Cybage",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "cybage.com",
+"careers_url": "https://cybage.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Workday",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "workday.com",
+"careers_url": "https://workday.com/en-us/company/careers/overview.html",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "Intuit",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "intuit.com",
+"careers_url": "https://intuit.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Maveric Systems",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "maveric.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Ampcus",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "ampcus.com",
+"careers_url": "https://ampcus.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "VMware",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "vmware.com",
+"careers_url": "https://vmware.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Adobe",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "adobe.io",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "WNS",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "wns.com",
+"careers_url": "https://wns.com/about-us/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Fortinet",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "fortinet.com",
+"careers_url": "https://fortinet.com/corporate/careers",
+"other_ats": "oracle hcm",
+"jobs": 0
+},
+{
+"name": "Happiest Minds",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "happiestminds.com",
+"careers_url": "https://careers.happiestminds.com/",
+"other_ats": "darwinbox",
+"jobs": 0
+},
+{
+"name": "Okta",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:okta"
+],
+"domain": "okta.com",
+"careers_url": "https://www.okta.com/company/careers/",
+"other_ats": null,
+"jobs": 115
+},
+{
+"name": "Mastek",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "mastek.com",
+"careers_url": "https://www.mastek.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "CrowdStrike",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "crowdstrike.com",
+"careers_url": "https://crowdstrike.com/en-us/careers/",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "Zscaler",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:zscaler"
+],
+"domain": "zscaler.com",
+"careers_url": "https://zscaler.com/careers",
+"other_ats": null,
+"jobs": 185
+},
+{
+"name": "Datadog",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:datadog"
+],
+"domain": "datadog.com",
+"careers_url": "https://datadog.com/careers",
+"other_ats": null,
+"jobs": 77
+},
+{
+"name": "New Relic",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:newrelic"
+],
+"domain": "newrelic.com",
+"careers_url": "https://newrelic.com/about/culture",
+"other_ats": null,
+"jobs": 10
+},
+{
+"name": "Dynatrace",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "dynatrace.com",
+"careers_url": "https://dynatrace.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Firstsource",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "firstsource.com",
+"careers_url": "https://firstsource.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Elastic",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:elastic"
+],
+"domain": "elastic.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 10
+},
+{
+"name": "Atlassian",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "atlassian.com",
+"careers_url": "https://atlassian.com/company/careers",
+"other_ats": "icims",
+"jobs": 0
+},
+{
+"name": "PagerDuty",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:pagerduty"
+],
+"domain": "pagerduty.com",
+"careers_url": "https://careers.pagerduty.com/home",
+"other_ats": null,
+"jobs": 8
+},
+{
+"name": "GitLab",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:gitlab"
+],
+"domain": "gitlab.com",
+"careers_url": "https://gitlab.com/jobs/",
+"other_ats": null,
+"jobs": 228
+},
+{
+"name": "Cyient",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "cyient.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Palo Alto Networks",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "paloaltonetworks.com",
+"careers_url": "https://events.paloaltonetworks.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "EPAM",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Databricks",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:databricks"
+],
+"domain": "databricks.com",
+"careers_url": "https://databricks.com/careers",
+"other_ats": null,
+"jobs": 115
+},
+{
+"name": "Rapido",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "MongoDB",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:mongodb"
+],
+"domain": "mongodb.com",
+"careers_url": "https://www.mongodb.com/company/careers",
+"other_ats": null,
+"jobs": 88
+},
+{
+"name": "Mailchimp",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "mailchimp.com",
+"careers_url": "https://mailchimp.com/jobs/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Twilio",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:twilio"
+],
+"domain": "twilio.com",
+"careers_url": "https://twilio.com/en-us/careers",
+"other_ats": null,
+"jobs": 102
+},
+{
+"name": "Salesforce",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "salesforce.com",
+"careers_url": "https://salesforce.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Gong",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"recruitee:gong"
+],
+"domain": "gong.com",
+"careers_url": "https://gong.com/jobs",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "HubSpot",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "hubspot.com",
+"careers_url": "https://www.hubspot.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Conduent",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Demandbase",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"ashby:demandbase"
+],
+"domain": "demandbase.com",
+"careers_url": "https://www.demandbase.com/about-us/careers/",
+"other_ats": null,
+"jobs": 7
+},
+{
+"name": "Salesloft",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:salesloft"
+],
+"domain": "salesloft.com",
+"careers_url": "https://salesloft.com/company/careers",
+"other_ats": null,
+"jobs": 10
+},
+{
+"name": "Highspot",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"lever:highspot"
+],
+"domain": "highspot.com",
+"careers_url": "https://www.seismic.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Confluent",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"ashby:confluent"
+],
+"domain": "confluent.io",
+"careers_url": "https://careers.confluent.io",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Outreach",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"lever:outreach"
+],
+"domain": "outreach.io",
+"careers_url": "https://outreach.io/company/working-at-outreach",
+"other_ats": null,
+"jobs": 5
+},
+{
+"name": "Seismic",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "seismic.com",
+"careers_url": "https://seismic.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Wix",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "wix.com",
+"careers_url": "https://careers.wix.com",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Qualified",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "qualified.com",
+"careers_url": "https://qualified.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "NetSuite",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Persistent Systems",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "persistent.co",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Intercom",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:intercom"
+],
+"domain": "intercom.co",
+"careers_url": null,
+"other_ats": null,
+"jobs": 5
+},
+{
+"name": "Shopify",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "shopify.com",
+"careers_url": "https://www.shopify.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Notion",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"ashby:notion"
+],
+"domain": "notion.com",
+"careers_url": "https://notion.com/careers",
+"other_ats": null,
+"jobs": 1
+},
+{
+"name": "Webflow",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:webflow",
+"ashby:webflow"
+],
+"domain": "webflow.com",
+"careers_url": "https://webflow.com/company/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "BigCommerce",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "bigcommerce.com",
+"careers_url": "https://www.commerce.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Clari",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Airtable",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:airtable"
+],
+"domain": "airtable.com",
+"careers_url": "https://airtable.com/careers",
+"other_ats": null,
+"jobs": 6
+},
+{
+"name": "6sense",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:6sense"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 23
+},
+{
+"name": "Apollo.io",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:apollo",
+"ashby:apollo"
+],
+"domain": "apollo.io",
+"careers_url": "https://apollo.io/careers",
+"other_ats": null,
+"jobs": 18
+},
+{
+"name": "Sonata Software",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "sonata-software.com",
+"careers_url": "https://sonata-software.com/careers",
+"other_ats": "darwinbox",
+"jobs": 0
+},
+{
+"name": "Juniper Networks",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "juniper-networks.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Rippling",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "rippling.com",
+"careers_url": "https://rippling.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Uberflip",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "uberflip.com",
+"careers_url": "https://uberflip.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Stripe",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:stripe"
+],
+"domain": "stripe.com",
+"careers_url": "https://stripe.com/en-nl/careers",
+"other_ats": null,
+"jobs": 164
+},
+{
+"name": "Coinbase",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:coinbase"
+],
+"domain": "coinbase.in",
+"careers_url": "https://coinbase.in/careers",
+"other_ats": null,
+"jobs": 192
+},
+{
+"name": "Asana",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:asana"
+],
+"domain": "asana.com",
+"careers_url": "https://asana.com/jobs",
+"other_ats": null,
+"jobs": 3
+},
+{
+"name": "Deel",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"ashby:deel"
+],
+"domain": "deel.com",
+"careers_url": "https://deel.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "HashiCorp",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Remote.com",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:remotecom"
+],
+"domain": "remote.com",
+"careers_url": "https://remote.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Procore",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "procore.com",
+"careers_url": "https://careers.procore.com/homepage",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Figma",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:figma"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 2
+},
+{
+"name": "Contentful",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:contentful"
+],
+"domain": "contentful.in",
+"careers_url": "https://contentful.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Splunk",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "splunk.ai",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Miro",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"ashby:miro"
+],
+"domain": "miro.com",
+"careers_url": "https://miro.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Synopsys",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "synopsys.com",
+"careers_url": "https://careers.synopsys.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Ansys",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "ansys.com",
+"careers_url": "https://www.ansys.synopsys.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Canva",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "PTC",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "ptc.com",
+"careers_url": "https://ptc.com/en/careers",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "Toast",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:toast"
+],
+"domain": "toast.in",
+"careers_url": "https://toast.in/careers",
+"other_ats": null,
+"jobs": 81
+},
+{
+"name": "Micron",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "micron.com",
+"careers_url": "https://www.micron.com/about/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Qualcomm",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "qualcomm.com",
+"careers_url": "https://qualcomm.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "NVIDIA",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "nvidia.com",
+"careers_url": "https://www.nvidia.com/en-eu/about-nvidia/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "AMD",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "amd.com",
+"careers_url": "https://amd.com/en/corporate/careers.html",
+"other_ats": "icims",
+"jobs": 0
+},
+{
+"name": "monday.com",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "monday.com",
+"careers_url": "https://monday.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Arista",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "arista.io",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Naturals",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "naturals.in",
+"careers_url": "https://naturals.in/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Wheels India",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "wheels.com",
+"careers_url": "https://www.wheels.com/public/careers/",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "ServiceNow",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Cadence",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "cadence.ai",
+"careers_url": "https://cadence.ai/en_US/home/company/careers.html",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Intel",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Tata Elxsi",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "tataelxsi.com",
+"careers_url": "https://tataelxsi.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Amara Raja",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "amararaja.com",
+"careers_url": "https://amararaja.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Texas Instruments",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "texasinstruments.in",
+"careers_url": "https://texasinstruments.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "KGiSL",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "kgisl.com",
+"careers_url": "https://www.kgisl.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Chennai Super Kings",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "chennaisuperkings.com",
+"careers_url": "https://www.chennaisuperkings.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "GRT Jewellers",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "grtjewellers.com",
+"careers_url": "https://grtjewellers.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "NetApp",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Pricol",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "pricol.com",
+"careers_url": "https://pricol.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Greaves Cotton",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "greavescotton.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Tata Consultancy Services",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "tata-consultancy.in",
+"careers_url": "https://tata-consultancy.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Autodesk",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Cheran Systems",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "cheran.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ZF",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Sanmar",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"greenhouse:sanmar"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 2
+},
+{
+"name": "Roots Industries",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "rootsindustries.com",
+"careers_url": "https://www.rootsindustries.com/careers/",
+"other_ats": "zoho recruit",
+"jobs": 0
+},
+{
+"name": "InFynd",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "infynd.com",
+"careers_url": "https://infynd.zohorecruit.in/jobs/Careers",
+"other_ats": "zoho recruit",
+"jobs": 0
+},
+{
+"name": "Snowflake",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"ashby:snowflake"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 68
+},
+{
+"name": "Kumaran Systems",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "kumaran.com",
+"careers_url": "https://kumaran.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Zilingo",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Trimble",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "trimble.com",
+"careers_url": "https://trimble.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "CGI",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "cgi.com",
+"careers_url": "https://cgi.com/en/careers/career-articles",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "CRI Pumps",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "cripumps.com",
+"careers_url": "https://www.crigroups.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Lucas TVS",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": "lucas-tvs.com",
+"careers_url": "https://career.lucas-tvs.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Sutherland Global",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"smartrecruiters:sutherland"
+],
+"domain": "sutherlandglobal.com",
+"careers_url": "https://www.jobs.sutherlandglobal.com/",
+"other_ats": null,
+"jobs": 65
+},
+{
+"name": "Carborundum Universal",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Emapta Global",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "emapta.com",
+"careers_url": "https://emapta.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Shanthi Gears",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "shanthigears.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Robert Bosch",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [
+"smartrecruiters:robertbosch"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 1
+},
+{
+"name": "Cimpress",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "cimpress.com",
+"careers_url": "https://cimpress.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Tube Investments",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Hatsun Agro",
+"city": "Chennai",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Excelsoft",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "excelsoft.com",
+"careers_url": "https://excelsoft.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Veeva",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [
+"lever:veeva"
+],
+"domain": "veeva.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 28
+},
+{
+"name": "Ucal",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "ucal.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Soliton Technologies",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "soliton.ai",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "PSG",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [
+"greenhouse:psg"
+],
+"domain": "psg.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 7
+},
+{
+"name": "Karpagam",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "karpagam.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Listennr",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "listennr.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Sakthi Group",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "sakthi.io",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Fingent",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ADYAPAN",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "adyapan.com",
+"careers_url": "https://career.adyapan.com",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "TCS",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [
+"greenhouse:tcs"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Appkrafterrz",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "appkrafterrz.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "STae",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "stae.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "VoltHyn",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "volthyn.com",
+"careers_url": "https://volthyn.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Sri Krishna",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [
+"recruitee:sri"
+],
+"domain": "srikrishna.com",
+"careers_url": "https://srikrishna.com/page/job-openings",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ARM InfoTech",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "arminfotech.com",
+"careers_url": "https://www.arminfotech.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Bizntl",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "bizntl.com",
+"careers_url": "https://bizntl.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Rathinam",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": "rathinam.ai",
+"careers_url": "https://rathinam.ai/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Western Digital",
+"city": "Chennai",
+"src": "curated",
+"ats": [
+"smartrecruiters:westerndigital"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 7
+},
+{
+"name": "ASTRA Consulting",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [
+"recruitee:astraconsulting"
+],
+"domain": "astraconsulting.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Suguna",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Anthaathi",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "anthaathi.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Lakshmi Machine Works",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Jgeneration",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Redington Limited",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "redington.ai",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "AskEVA",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "askeva.in",
+"careers_url": "https://askeva.in/career.html",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Elgi Equipments",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "WPP Media",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [
+"greenhouse:wppmedia"
+],
+"domain": "wppmedia.com",
+"careers_url": "https://wppmedia.com/careers",
+"other_ats": null,
+"jobs": 62
+},
+{
+"name": "Ness Digital Engineering",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Paresha HR Services Private Limited",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "pareshahr.com",
+"careers_url": "https://pareshahr.com/jobs/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Bosch Global Software",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Uniforms India",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "uniforms.co",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Bannari Amman",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Tamilnad Mercantile Bank",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Comcast",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Loyalty Juggernaut",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "abcentralised.com",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "abcentralised.com",
+"careers_url": "https://abcentralised.com/work-with-me",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "One of the Group of Colleges in Tamil Nadu",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Glyxa Foods",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Muthu marketing",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "FACE Prep",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "faceprep.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Quartrdesign.com",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "quartrdesign.com",
+"careers_url": "https://quartrdesign.com/career",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "DROPS CHEMICALS",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "dropschemicals.com",
+"careers_url": "https://dropschemicals.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "NowPurchase",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "nowpurchase.com",
+"careers_url": "https://nowpurchase.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Foodhub",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "foodhub.com",
+"careers_url": "https://foodhubcareers.com",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "EFTTO",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "RightDirect Growth Consulting Company",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "vBots",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "vbots.ai",
+"careers_url": "https://vbots.ai/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ENVIDOX SOLUTIONS",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "envidoxsolutions.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "FINEWOOD PRODUCTS LTD",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "HAUL Material Handling",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Marma Fintech",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "marmafintech.com",
+"careers_url": "https://marmafintech.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "DMAIC Academy & Consultancy",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "MokshaaLLC",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "mokshaallc.com",
+"careers_url": "https://www.mokshaallc.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Workafella",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "workafella.com",
+"careers_url": "https://www.workafella.com/careers/",
+"other_ats": null,
+"jobs": 2
+},
+{
+"name": "Rathinam Global University",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "EXL",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "exl.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Lanstitut",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "lanstitut.com",
+"careers_url": "https://lanstitut.com/career-hiring",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Votch AI",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Byepo Technologies",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "byepo.com",
+"careers_url": "https://byepo.com/careers",
+"other_ats": "zoho recruit",
+"jobs": 0
+},
+{
+"name": "Xerago",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "xerago.com",
+"careers_url": "https://xerago.com/career",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Talentgigs",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "talentgigs.com",
+"careers_url": "https://talentgigs.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "S V Medical Technologies",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Adspot Advertising",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "YES Germany",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [
+"greenhouse:yes"
+],
+"domain": "yesgermany.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Wenova Brands",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "wenovabrands.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Regent Biochem",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [
+"greenhouse:regent",
+"ashby:regent"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 1
+},
+{
+"name": "City Union Bank",
+"city": "Coimbatore",
+"src": "curated",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Vintorex Digital Solutions",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Veranda RACE",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "verandarace.com",
+"careers_url": "https://verandarace.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "SurveySparrow",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "surveysparrow.com",
+"careers_url": "https://surveysparrow.com/careers/?itm_source=website&amp;itm_medium=footer1&amp;itm_campaign=internal-page&amp;itm_content=/careers",
+"other_ats": "keka",
+"jobs": 0
+},
+{
+"name": "SmartRun Technologies",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "smartrun.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Nest Builders Inc",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "nestbuilders.com",
+"careers_url": "https://nestbuilders.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Ciklum India",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "ciklum.com",
+"careers_url": "https://jobs.ciklum.com/",
+"other_ats": "oracle hcm",
+"jobs": 0
+},
+{
+"name": "Twin Health",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"greenhouse:twinhealth"
+],
+"domain": "twinhealth.com",
+"careers_url": "https://twinhealth.com/careers",
+"other_ats": null,
+"jobs": 31
+},
+{
+"name": "Codeflix Consultancy Services Pvt Ltd",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Sharada Estates",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "sharadaestates.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Eskimo Advertising Factory",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "eskimoadvertisingfactory.com",
+"careers_url": "https://eskimoadvertisingfactory.com/career/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Rocketlane",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "rocketlane.com",
+"careers_url": "https://careers.kula.ai/rocketlane",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Innopas",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "innopas.com",
+"careers_url": "https://innopas.com/careers.html",
+"other_ats": "zoho recruit",
+"jobs": 0
+},
+{
+"name": "Hitachi Energy",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "hitachienergy.com",
+"careers_url": "https://hitachienergy.com/search?q=jobs",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "VADIVAM\u00ae",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "vadivam.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Howdy Chats",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "howdychats.com",
+"careers_url": "https://howdychats.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "LayArt Academy",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "New Royal Builders",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [
+"greenhouse:new"
+],
+"domain": "newroyalbuilders.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Texila Educare and Healthcare and Technology Enterprise Pvt Ltd",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Cotecna",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "cotecna.com",
+"careers_url": "https://cotecna.com/en/about/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Aspire Software",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "aspiresoftware.com",
+"careers_url": "https://aspiresoftware.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Moring AI",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "moringai.in",
+"careers_url": "https://moringai.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Xylem",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "xylem.com",
+"careers_url": "https://xylem.com/en-us/careers/",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "TAMIZH | \u0ba4\u0bae\u0bbf\u0bb4",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "tamizh.ai",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Linz Technologies",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "linz.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Vendolite India Private Ltd.",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "vendolite.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "I P R S",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "iprs.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Career Crafterz",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"lever:career"
+],
+"domain": "careercrafterz.com",
+"careers_url": "https://careercrafterz.com/wp-content/themes/career-craft/css/bootstrap.min.css",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Matrimony.com Limited",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Emerson",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "emerson.com",
+"careers_url": "https://emerson.com/en/corporate/careers",
+"other_ats": "oracle hcm",
+"jobs": 0
+},
+{
+"name": "YNOS Venture Engine",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Bajaj Capital Ltd",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "bajajcapital.com",
+"careers_url": "https://bajajcapital.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "TuTr Hyperloop",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Lehry Industries Pvt Ltd",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "lehryindustries.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Techtinium",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "techtinium.com",
+"careers_url": "https://techtinium.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Grand Royal Tours P Ltd",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [
+"lever:grand"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "MICROFILT INDIA PVT LTD",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Konecranes",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"smartrecruiters:konecranes"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 71
+},
+{
+"name": "Prognova",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "prognova.com",
+"careers_url": "https://prognova.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Satori Creatives LLP",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ShineUp Business Solutions",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Fully Promoted India",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "fullypromoted.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Geysers International",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "NJK",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Galaxy Inc.",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"greenhouse:galaxy",
+"greenhouse:galaxydigitalservices"
+],
+"domain": "galaxy.com",
+"careers_url": "https://www.galaxy.com/careers",
+"other_ats": null,
+"jobs": 16
+},
+{
+"name": "upGrad GSP",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "upgradgsp.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Jadvix LTD",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Stryker",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "stryker.com",
+"careers_url": "https://www.stryker.com/careers",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "FB Education Services",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "fbeducation.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "NTT DATA, Inc.",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Spendflo",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "spendflo.com",
+"careers_url": "https://spendflo.zohorecruit.com/jobs/Job-openings",
+"other_ats": "zoho recruit",
+"jobs": 0
+},
+{
+"name": "Bayer",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ks enterprises",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "PSAFL Speedmark Forwarding Private Limited",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Indian Designs Exports Pvt. Ltd.",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "TRUEAILAB",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "5th Avenue",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Pnr Enterprises",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Courtyard by Marriott",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "LLM LOVE LIFE MOMENTS",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "SIP Academy India Pvt. Ltd.,",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "sip-academy.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Nilaas Infotech",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Salexi HR Advisory Pvt. Ltd",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Jio",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "jio.com",
+"careers_url": "https://careers.jio.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "A.N.MARKET SOLUTIONS PRIVATE LIMITED",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "HiSuccess Consulting Services",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Haskoning",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "haskoning.com",
+"careers_url": "https://haskoning.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Idyaite",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "idyaite.com",
+"careers_url": "https://idyaite.ai/join-us/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "SuperBotics MultiTech",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Red Bull",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [
+"smartrecruiters:redbull"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 10
+},
+{
+"name": "Avantor",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "avantor.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Flowserve Corporation",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "flowserve.com",
+"careers_url": "https://careers.flowserve.com/?utm_source=flowserve.com&amp;utm_medium=referral&amp;utm_campaign=careerssite&amp;vs=4263",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "4K Sports Infra Private Limited",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "DBA tech private limited",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "dba-tech.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "RRAJYOGG Electricals Pvt. Ltd.",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "VANMATHI GROUP OF COMPANIES",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "DBS Bank",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "dbsbank.in",
+"careers_url": "https://www.dbsbank.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Pureluxe professional",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "The Muthoot Group",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Vontier",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "vontier.com",
+"careers_url": "https://vontier.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "KRK BRICKS",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Tics Consulting and Management",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Sheraton Hotels & Resorts",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "IKS Health",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "ikshealth.com",
+"careers_url": "https://ikshealth.com/careers/",
+"other_ats": "oracle hcm",
+"jobs": 0
+},
+{
+"name": "Garrett - Advancing Motion",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Zigsaw",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "zigsaw.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "IDFC FIRST Bank",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "idfcfirstbank.com",
+"careers_url": "https://careers.idfcfirst.bank.in/in/en/home?utm_source=website&utm_medium=L1TheBankCareers&utm_campaign=Careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Novus International, Inc.",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [
+"ashby:novus"
+],
+"domain": "novus-international.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Larsen & Toubro",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "larsentoubro.com",
+"careers_url": "https://www.larsentoubro.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "X -Power Tech",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Based out of Madurai",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "UST",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "ust.com",
+"careers_url": "https://www.ust.com/en/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "DharmikVibes | Spirituality, Experience & Wellness",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "DMart - Avenue Supermarts Ltd",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "HCLTech",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "hcltech.com",
+"careers_url": "https://hcltech.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "SkillLabs",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "skilllabs.ai",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Medialogic Solutions Pvt Ltd",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "medialogic.com",
+"careers_url": "https://medialogic.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ACUMEUS SOLUTIONS",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "acumeus.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Guidehouse",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "guidehouse.com",
+"careers_url": "https://guidehouse.com/careers",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "U.S. Bank",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "usbank.com",
+"careers_url": "https://careers.usbank.com",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "SitusAMC",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "situsamc.com",
+"careers_url": "https://situsamc.com/resources-insights/white-papers/careers-situsamc",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "Porter",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [
+"greenhouse:porter",
+"lever:porter"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "DATAMARK, Inc.",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "datamark.co",
+"careers_url": "https://datamark.co/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Alight Solutions",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Movate",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "movate.com",
+"careers_url": "https://www.movate.com/careers-at-movate/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "eClerx",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ecH-aaR Manpower Solutions",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "echaarmanpower.com",
+"careers_url": "https://echaarmanpower.com/job-dashboard/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Staunch HR Services Private Limited",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "MSCI Inc.",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Blue Dart",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"lever:blue"
+],
+"domain": "bluedart.com",
+"careers_url": "https://bluedart.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Vaagdhara Ventura",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "vaagdharaventura.com",
+"careers_url": "https://vaagdharaventura.com/work-with-us/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Perfict",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "AHAM GROUP OF COMPANIES",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "SVR Robotics",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "svrrobotics.com",
+"careers_url": "https://svrrobotics.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Accenture in India",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Bunge",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "bunge.com",
+"careers_url": "https://bunge.com/css/bunge-main.css?v=Fz9AAjOS0eRfieFmECN6nmPKefBvna_uqjOTue-ZrVg",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Beam Craft India Pvt Ltd",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [
+"greenhouse:beam"
+],
+"domain": "beamcraft.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Kavi India",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "kavi.io",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Prime Video & Amazon MGM Studios",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "McCain Foods",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Staples India",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "staples.in",
+"careers_url": "https://staples.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Billed Right - an Inc. 5000 company",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Sheenlac Paints Limited",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "sheenlacpaints.com",
+"careers_url": "https://sheenlacpaints.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Wonder Worth Solutions",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Justdial",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Credit Saison India",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "creditsaison.in",
+"careers_url": "https://creditsaison.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Antal International",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "WhiteSlips Job Management Consultants",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "AlloyPress",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "alloypress.com",
+"careers_url": "https://alloypress.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Bank of America",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "bankofamerica.com",
+"careers_url": "https://bankofamerica.com/careers",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "Samuga",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "samuga.in",
+"careers_url": "https://samuga.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ABC - Aditya Birla Money Limited",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "R1 RCM",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ABC - Aditya Birla Housing Finance Limited",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "1WebWorld",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "1webworld.com",
+"careers_url": "https://whatsapp.com/channel/0029Va7ikRoK5cDBWpl6CJ1o",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "BNP Paribas",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "UltraTech Cement",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "ultratechcement.com",
+"careers_url": "https://ultratechcement.com/corporate/career/overview",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "New Horizons",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [
+"greenhouse:new"
+],
+"domain": "newhorizons.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ACH Pvt Ltd",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "ach.in",
+"careers_url": "https://ach.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Vodafone Idea Limited",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "vodafoneidea.com",
+"careers_url": "https://www.myvi.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "UPS",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "ups.ai",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Sylvester Technologies",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "sylvester.ai",
+"careers_url": "https://sylvester.ai/work-with-us",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "DHL",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Aditya Birla Sun Life Insurance",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Novartis India",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ISPL SUPPORT SERVICES",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"smartrecruiters:ispl"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 1
+},
+{
+"name": "Yubi Markets",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "yubimarkets.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Confidentiel",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "confidentiel.io",
+"careers_url": "https://www.confidentiel.io/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Novac Technology Solutions",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "novac.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "WishCare",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "wishcare.co",
+"careers_url": "https://wishcare.co/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "IndiVillage Tech Solutions",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Zynith Labs",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "zynithlabs.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Unstract",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "unstract.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Brite",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "brite.com",
+"careers_url": "https://brite.com/about/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Aditya Birla Capital",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "MoveSmart Rentals",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "movesmartrentals.com",
+"careers_url": "https://movesmartrentals.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Alation",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "alation.com",
+"careers_url": "https://alation.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Inchcape Shipping Services",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "HID",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Quantcast",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"lever:quantcast",
+"ashby:quantcast"
+],
+"domain": "quantcast.com",
+"careers_url": "https://quantcast.com/careers",
+"other_ats": null,
+"jobs": 3
+},
+{
+"name": "GrayQuest",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "grayquest.com",
+"careers_url": "https://grayquest.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Weaver India",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "weaver.com",
+"careers_url": "https://weaver.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "NeuZem",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "neuzem.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Origin Nutrition",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "originnutrition.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "VLAND CONSULTING ENGINEERS INDIA",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Skychrolon Innovations",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "eMICROLABS",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "EY",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "GoZen",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "gozen.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Orion Innovation",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [
+"greenhouse:orioninnovation"
+],
+"domain": "orioninnovation.com",
+"careers_url": "https://www.orioninnovation.com/careers/job/",
+"other_ats": null,
+"jobs": 30
+},
+{
+"name": "Village Decor",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [
+"greenhouse:village"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "AgileEngine",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "agileengine.com",
+"careers_url": "https://join.agileengine.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Astreya",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [
+"lever:astreya"
+],
+"domain": "astreya.com",
+"careers_url": "https://astreya.com/about-us/careers",
+"other_ats": "workday",
+"jobs": 1
+},
+{
+"name": "Cloud Prints",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "dentsu",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "dentsu.com",
+"careers_url": "https://dentsu.com/careers",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "VenPep Group",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "venpep.com",
+"careers_url": "https://venpep.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Gnxtace Technologies",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "gnxtace.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "SKS Veterinary Hospital",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "RIACT",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "riact.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "dotSolved Systems Inc.",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "dotsolved.com",
+"careers_url": "https://jobs.dotsolved.com/jobs/Careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "The Fokxx Company",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Mahindra and Mahindra Limited [Automotive and Farm Equipment Business]",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "SBI Card",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "sbicard.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Altraize",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "altraize.com",
+"careers_url": "https://altraize.com/jobs.html",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "RX Global",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "rxglobal.com",
+"careers_url": "https://rxglobal.com/event-jobs",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Corpay",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "corpay.com",
+"careers_url": "https://corpay.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Thirumalai Engineering Industries",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ACURA SOLUTIONS LTD",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "acura.io",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Aditi Consulting",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "aditiconsulting.com",
+"careers_url": "https://aditiconsulting.com/careers?hsLang=en",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "KONE",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "kone.com",
+"careers_url": "https://kone.com/global/en/search-results.html?query=Careers",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "Flexiple",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "flexiple.com",
+"careers_url": "https://flexiple.com/talent",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Tata Communications",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "tatacommunications.com",
+"careers_url": "https://jobs.tatacommunications.com/home",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Newpage Solutions",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "newpage.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Havas Edge",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "havasedge.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "NatWest Group",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "natwest.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ASSA ABLOY Group",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "assaabloy.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Cartrabbit",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "cartrabbit.io",
+"careers_url": "https://cartrabbit.io/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "MaxVal Group, Inc.",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "maxval.ai",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Social Beat",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "socialbeat.in",
+"careers_url": "https://www.socialbeat.in/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Orange Digital Marketing",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "orangedigitalmarketing.com",
+"careers_url": "https://orangedigitalmarketing.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Ecog Core Technologies",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "SISA",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "sisa.ai",
+"careers_url": "https://sisa.ai/careers",
+"other_ats": "keka",
+"jobs": 0
+},
+{
+"name": "Mold-Masters Limited",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "moldmasters.com",
+"careers_url": "https://moldmasters.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Crane Authentication (NXT)",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "DrPlus Private Limited",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "drplus.ai",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "A.P. Moller - Maersk",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "HMH",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Skylink Fibernet",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [
+"ashby:skylink"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Team Geek Solutions",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Cloutgency",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "cloutgency.com",
+"careers_url": "https://cloutgency.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Symbiosis Management Consultants P Limited",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Bracknor Investment Group",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "GE Vernova",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "gevernova.com",
+"careers_url": "https://careers.gevernova.com",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "LexisNexis Risk Solutions",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "lexisnexisrisk.com",
+"careers_url": "https://lexisnexisrisk.com/en-us/about-us/careers",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "S PRO HR CONSULTANCY SERVICES",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "TING",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "ting.in",
+"careers_url": "https://ting.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Viraaj HR Solutions Private Limited",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Aurawill",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Royal York Property Management",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "royalyorkpropertymanagement.com",
+"careers_url": "https://royalyorkpropertymanagement.ca/jobs",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Indsafri",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "indsafri.com",
+"careers_url": "https://indsafri.com/career/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "BLUTYGA",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "blutyga.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ThreatXIntel",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "threatxintel.com",
+"careers_url": "https://threatxintel.com/contact.html?topic=careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "INNOPPL IT SERVICES",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "AthloMark",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Meyyu\u2019s clothing",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Digisource Solutions (P) Ltd",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "PwC Acceleration Center India",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "EasyFix Expert",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Clarivate",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "clarivate.com",
+"careers_url": "https://careers.clarivate.com",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "First Soft Solutions LLC",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Adishtu_Tec_Lab",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "adishtuteclab.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "VHAN Confiance (OPC) Private Limited",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Greatify",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "greatify.ai",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Nissan Motor Corporation",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "C V Raman Academy",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "cvramanacademy.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Bookwedgo",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Super Humans",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"greenhouse:super",
+"lever:super"
+],
+"domain": "superhumans.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Elephant in the Boardroom",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "elephantintheboardroom.com",
+"careers_url": "https://elephantintheboardroom.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Regami Solutions",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Luminocore",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "BookingBee.ai",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "bookingbee.ai",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Embee Software",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "embeesoftware.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Garuda Aerospace Limited",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "garudaaerospace.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Poornatha (Business & Leadership Education Company)",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Cosmisol Energy",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "cosmisolenergy.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "SRK SOLUTIONS LIMITED",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "srk.com",
+"careers_url": "https://srk.com/en/careers-overview",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "W3Global",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "w3global.com",
+"careers_url": "https://w3global.com/search-jobs.php",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Golden Opportunities",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Recruitable",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "recruitable.io",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "vr pharmaceuticals private limited",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "vrpharmaceuticals.com",
+"careers_url": "https://vrpharmaceuticals.com/career.php",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Great Lakes Institute of Management",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Langford Staffing",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "langfordstaffing.com",
+"careers_url": "https://langfordstaffing.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Xencia Technology Solutions",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "xencia.com",
+"careers_url": "https://careers.xencia.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Cityinfo Services Pvt. Ltd.",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "cityinfo.io",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "yakkaservices",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "yakkaservices.com",
+"careers_url": "https://yakkaservices.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Goed Properties",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "goedproperties.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "DigiPlus Agency",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Ford Motor Company",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "5 Star Real Estate",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "G4S",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "g4s.com",
+"careers_url": "https://g4s.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "CodeFerme Solutions Pvt. Ltd.,",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "codeferme.com",
+"careers_url": "https://codeferme.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Valam Solutions",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "valam.io",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "FACE Prep Campus",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "faceprepcampus.com",
+"careers_url": "https://fp-carrers.web.app/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Nipro Weitek",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "niproweitek.com",
+"careers_url": "https://niproweitek.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "College",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "college.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Lead IAS Academy",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "leadiasacademy.com",
+"careers_url": "https://leadiasacademy.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Prodeets",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "prodeets.com",
+"careers_url": "https://prodeets.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Empire housing and property",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "The New Indian Express",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "codetalonofficial",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "sarainfotech",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "sarainfotech.com",
+"careers_url": "https://sarainfotech.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Royal Land Developers",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "The Indus Valley",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Kickstart Digital",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Poshmark",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"greenhouse:poshmark",
+"ashby:poshmark"
+],
+"domain": "poshmark.com",
+"careers_url": "https://poshmark.com/careers",
+"other_ats": null,
+"jobs": 4
+},
+{
+"name": "pkkeys",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "pkkeys.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "VMax Wellness",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [
+"greenhouse:vmax",
+"ashby:vmax"
+],
+"domain": "vmaxwellness.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Spellzee",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "spellzee.in",
+"careers_url": "https://spellzee.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "MyCareernet",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "mycareernet.com",
+"careers_url": "https://mycareernet.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Sarva Consulting Services",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "REDSTAG LOGISTICS",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "KD vs KG",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "kdvskg.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Schima Sysnet and Systems",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "KMH Realtor",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Mini India Limited Liability Company",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "WaiiPod",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "waiipod.com",
+"careers_url": "https://waiipod.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Qifaw Technologies Private Limited",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "techcarrot",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "techcarrot.com",
+"careers_url": "https://techcarrot.ae/careers/",
+"other_ats": "zoho recruit",
+"jobs": 0
+},
+{
+"name": "Photon",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "photon.com",
+"careers_url": "https://photon.com/careers",
+"other_ats": "oracle hcm",
+"jobs": 0
+},
+{
+"name": "Rocket India",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "rocket.io",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "GSQUARE REAL ESTATES PRIVATE LIMITED",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "RapidData",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "rapiddata.com",
+"careers_url": "https://rapiddata.com/about/careers.html",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Andromeda Sales & Distribution Pvt Ltd",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [
+"ashby:andromeda"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 12
+},
+{
+"name": "Reliance Infocomm Limited",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Petrofac",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "petrofac.com",
+"careers_url": "https://petrofac.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Aintiram Web Tech",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "GlobalLogic",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "globallogic.com",
+"careers_url": "https://www.globallogic.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "PULS Group",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "puls.com",
+"careers_url": "https://puls.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "GramPro Business Services Pvt. Ltd.",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "LTM",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "ltm.com",
+"careers_url": "https://www.ltm.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Bramma Clinics",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Prose on Pixels",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"ashby:prose"
+],
+"domain": "proseonpixels.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "RemitBee\u2122",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "remitbee.com",
+"careers_url": "https://remitbee.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "CarePal Money",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "carepalmoney.com",
+"careers_url": "https://carepalmoney.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "sri Annamalaiyar Jewellery",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [
+"recruitee:sri"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "HuntingCube",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "huntingcube.co",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Pinnacle Group, Inc.",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "pinnacle.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "iamneo - An NIIT Venture",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Big Bang Boom Solutions Private Limited",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "bigbangboom.com",
+"careers_url": "https://bigbangboom.com/career",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Perfint Healthcare Pvt Ltd.",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "perfinthealthcare.com",
+"careers_url": "https://perfinthealthcare.com/careers.php",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Reveille Technologies,Inc",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "reveille.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "JAKSON Group",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "jakson.com",
+"careers_url": "https://jakson.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Curefit",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "curefit.com",
+"careers_url": "https://careers.cult.fit/cult/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Memfill Tech Private Limited",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "FloQ Pumps",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "floqpumps.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Kalpana Eye Clinic",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "kalpanaeyeclinic.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "HMCapital (Hedge Matrix Capital Trust) | A SEBI Registered AIF3 Institution.",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "CAB Experiences",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "cabexperiences.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "MOUNT ROOFING AND STRUCTURES PVT LTD",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Padink Engineering",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Greif",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "greif.com",
+"careers_url": "https://www.linkedin.com/company/greif/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Byte-Mentor",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "bytementor.in",
+"careers_url": "https://bytementor.in/jobs",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Coloplast",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "coloplast.com",
+"careers_url": "https://coloplast.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "CampusCrew",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "campuscrew.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Aurolab",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "aurolab.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Roche",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "roche.com",
+"careers_url": "https://careers.roche.com",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Hilton",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "PIP Global Safety",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"lever:pip"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Thisai",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "thisai.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "The ePlane Company",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Arrowster",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "arrowster.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "SRM Global Hospitals",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"greenhouse:srm"
+],
+"domain": "srmhospitals.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Bridgewoods International School",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "People Prime Worldwide",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Baashyaam Constructions",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Luxury Personified",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "luxurypersonified.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Ecube Corporate Solutions Pvt Ltd",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Amadora Artisan Ice Cream",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "L & T Case Equipment Private Limited",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Youth United Council of India",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Dr. Mehta's Hospitals",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Softview Infotech",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "softviewinfotech.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Jvala Immersive Experience",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "TQC Ltd",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ZenCure Holistic Studio",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Rams Real estates",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "ramsrealestates.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Pfizer",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Assurify Technology Pvt Ltd",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "assurify.in",
+"careers_url": "https://assurify.in/careers.html",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "FRQ BRO Private Limited (OPPO-Tamilnadu)",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Fronius India",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "fronius.com",
+"careers_url": "https://fronius.com/careers",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "TIMAC AGRO India",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "timacagro.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Livspace",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "livspace.com",
+"careers_url": "https://livspace.com/in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Colgate-Palmolive (India) Ltd",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "PrivacySEK",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "privacysek.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Tab Infinity",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "tabinfinity.com",
+"careers_url": "https://tabinfinity.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "SaffronStays",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "saffronstays.com",
+"careers_url": "https://saffronstays.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Vamsha Retail Ventures Private Limited",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "TekPillar\u00ae",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "tekpillar.com",
+"careers_url": "https://tekpillar.com/jobs-listing/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Maitsys",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "maitsys.com",
+"careers_url": "https://maitsys.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "WPP Production",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"greenhouse:wppproduction"
+],
+"domain": "wppproduction.com",
+"careers_url": "https://wppproduction.com/careers",
+"other_ats": null,
+"jobs": 21
+},
+{
+"name": "JioStar",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "jiostar.com",
+"careers_url": "https://jiostar.wd102.myworkdayjobs.com/JioStar",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "CJ PAINTING CONTRACTORS",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "AMW Vacay",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "amwvacay.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "YES BANK",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [
+"greenhouse:yes"
+],
+"domain": "yesbank.io",
+"careers_url": "https://yesbank.io/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Jeyam and Company",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Microsystems",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "microsystems.in",
+"careers_url": "https://microsystems.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "NETGEAR",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"ashby:netgear"
+],
+"domain": "netgear.com",
+"careers_url": "https://netgear.com/about/careers/sanjose-usa/",
+"other_ats": null,
+"jobs": 32
+},
+{
+"name": "Classic Marble Company",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "classicmarblecompany.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ARUNA INDUSTRIAL CORPORATION",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "IBM",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "ibm.com",
+"careers_url": "https://ibm.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Revolut",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "revolut.ai",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "ZoomRx",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"greenhouse:zoomrx"
+],
+"domain": "zoomrx.com",
+"careers_url": "https://zoomrx.com/careers",
+"other_ats": null,
+"jobs": 11
+},
+{
+"name": "Wideflo Innovations Private Limited",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Profitcast Growth Marketing Agency",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Visteon Corporation",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "visteon.com",
+"careers_url": "https://www.visteon.com/careers/join-us/default.aspx",
+"other_ats": "darwinbox",
+"jobs": 0
+},
+{
+"name": "Adani Total Gas",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Platform Science",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"greenhouse:platformscience"
+],
+"domain": "platformscience.com",
+"careers_url": "https://platformscience.com/careers",
+"other_ats": null,
+"jobs": 6
+},
+{
+"name": "KRZ Technologies",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "krz.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Optum",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "optum.com",
+"careers_url": "https://optum.com/en/careers.html",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "WP Rocket",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "wprocket.in",
+"careers_url": "https://wprocket.in/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Fresenius Medical Care",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "freseniusmedicalcare.com",
+"careers_url": "https://jobs.freseniusmedicalcare.com/",
+"other_ats": "workday",
+"jobs": 0
+},
+{
+"name": "Bhaktilok",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": "bhaktilok.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "NKT",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "nkt.com",
+"careers_url": "https://nkt.com/career",
+"other_ats": "successfactors",
+"jobs": 0
+},
+{
+"name": "CAMS Limited",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "cams.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Foxsense Innovations",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "foxsenseinnovations.com",
+"careers_url": "https://foxsenseinnovations.com/careers",
+"other_ats": "keka",
+"jobs": 0
+},
+{
+"name": "GSPANN Technologies, Inc",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "gspann.com",
+"careers_url": "https://careers.gspann.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "VentraGate",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "ventragate.com",
+"careers_url": "https://ventragate.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Blue Yonder",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [
+"lever:blue"
+],
+"domain": "blueyonder.com",
+"careers_url": "https://careers.blueyonder.com",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Strategy",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "strategy.ai",
+"careers_url": "https://strategy.ai/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Onwords Automation Private Limited",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Propleaf Realty Tech\u00ae",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "An iconic Indian engineering group with distinguished heritage",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "MTG Learning Media Pvt. Ltd. (MTG Books)",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "mobi",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [
+"ashby:mobi"
+],
+"domain": "mobi.ai",
+"careers_url": "https://mobi.ai/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Uplers",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "uplers.com",
+"careers_url": "https://uplers.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Magma ChargeSpot",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "KLA",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Hexnode",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "hexnode.com",
+"careers_url": "https://mitsogo.com/careers/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Radware",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "radware.com",
+"careers_url": "https://radware.com/careers",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Worktual",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "worktual.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Isha Foundation",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Hirezo.co",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": "hirezo.co",
+"careers_url": "https://hirezo.co/?page_id=1019",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Gen Purple",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "genpurple.in",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "SRIVATHSA INDUSTRIES",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "First Job",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "first-job.com",
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Welspun World",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Siemens Healthineers",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "siemens-healthineers.com",
+"careers_url": "https://events.siemens-healthineers.com/",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Access | Information Management",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"ashby:access"
+],
+"domain": "accessinformationmanagement.com",
+"careers_url": "https://www.accesscorp.com/about/careers/",
+"other_ats": null,
+"jobs": 1
+},
+{
+"name": "KSB Company",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "PSA BDP",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": "psabdp.com",
+"careers_url": "https://psabdp.com/careers/career-opportunities",
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Walmart Global Tech India",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Dozee",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"lever:dozee"
+],
+"domain": "dozee.io",
+"careers_url": "https://dozee.io/careers",
+"other_ats": null,
+"jobs": 25
+},
+{
+"name": "Percona",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"ashby:percona"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 3
+},
+{
+"name": "Best Of Breed Software Solutions India Pvt Ltd",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Zazzle Salons",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [
+"lever:zazzle"
+],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Saasta Software & Services",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Trekea Mobile",
+"city": "Tamil Nadu",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Chennai Institute of Technology",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "Havas Creative Network India",
+"city": "Chennai",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+},
+{
+"name": "SSA SOFTWARE SOLUTIONS",
+"city": "Coimbatore",
+"src": "linkedin",
+"ats": [],
+"domain": null,
+"careers_url": null,
+"other_ats": null,
+"jobs": 0
+}
+]

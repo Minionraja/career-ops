@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>Company career pages</title>
+<style>body{font:14px system-ui;margin:24px;background:#f6f7f9}table{border-collapse:collapse;background:#fff;width:100%}td,th{padding:7px 10px;border-bottom:1px solid #e5e7eb;text-align:left}a{color:#4f46e5}input{padding:7px;margin:0 0 10px;min-width:260px}</style>
+<h2>Company career pages found (Chennai, Coimbatore and others) · <a href="/">back to jobs</a></h2>
+<input id=q placeholder="filter"><table><thead><tr><th>Company<th>City<th>Careers page<th>Job board<th>Jobs pulled</table>
+<script>fetch('companies.json').then(r=>r.json()).then(d=>{const b=document.querySelector('table');const f=()=>{const q=document.getElementById('q').value.toLowerCase();b.tBodies[0]&&b.tBodies[0].remove();const t=b.createTBody();d.filter(r=>(r.name+r.ats).toLowerCase().includes(q)).forEach(r=>t.insertAdjacentHTML('beforeend',`<tr><td>${r.name}<td>${r.city}<td>${r.careers?`<a href="${r.careers}" target=_blank>${r.careers.slice(0,70)}</a>`:''}<td>${r.ats}<td>${r.jobs}`))};document.getElementById('q').oninput=f;f()})</script>
