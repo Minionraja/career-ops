@@ -1,0 +1,4007 @@
+[
+{
+"name": "Zoho",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Freshworks",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Chargebee",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Kissflow",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Uniphore",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Gupshup",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Zuora",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "ZoomInfo",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Zendesk",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Sprinklr",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Ramco Systems",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Hexaware",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Cognizant",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Virtusa",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Aspire Systems",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Saksoft",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Intellect Design Arena",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Polaris Consulting",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Sutherland",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "CSS Corp",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Infosys BPM",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Agilisium",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Tiger Analytics",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "LatentView",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "FourKites",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Atlan",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Kovai.co",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Zeta",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Bahwan Cybertek",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Mad Street Den",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Zifo",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "GoFrugal",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Indium Software",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Tessolve",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Ideas2IT",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Springworks",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Wizcommerce",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "PayPal",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Ford Business Solutions",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Dassault Systemes",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Verizon",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Walmart Global Tech",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Ascendion",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Mphasis",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Sify",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Paycor",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Brillio",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Capgemini",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Accenture",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Deloitte",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "KPMG",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Citi",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Standard Chartered",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "HCL",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Wipro",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Tech Mahindra",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Infosys",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "DXC",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Fidelity",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "BNY Mellon",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "State Street",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Societe Generale",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "HSBC",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Barclays",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "JPMorgan",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Amazon",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Microsoft",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Oracle",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "SAP",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Cisco",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Dell",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Nokia",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Bosch",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Siemens",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Schneider Electric",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Honeywell",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Caterpillar",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Hyundai",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Royal Enfield",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "TVS Motor",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Ashok Leyland",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Murugappa",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Cholamandalam",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Sundaram Finance",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Shriram",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Muthoot",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Equitas",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Kotak",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Bajaj Finserv",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Apollo Hospitals",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Sun TV",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Pearson",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "McGraw Hill",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Thomson Reuters",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Wolters Kluwer",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Elsevier",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Springer Nature",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Zebra Technologies",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Mastercard",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Visa",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Cars24",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Bounce",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Ather Energy",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Meesho",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Swiggy",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Zomato",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "PhonePe",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Razorpay",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "CRED",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Groww",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Slice",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Juspay",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Cashfree",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Pine Labs",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Setu",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Navi",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Lenskart",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Nykaa",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Urban Company",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Mobikwik",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Paytm",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Dream11",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Unacademy",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Vedantu",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "upGrad",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Simplilearn",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Coursera",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Udemy",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Whatfix",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Postman",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "BrowserStack",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "ClearTax",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "CleverTap",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "MoEngage",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "WebEngage",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Netcore",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Zenoti",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Haptik",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Yellow.ai",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Darwinbox",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "LeadSquared",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Mindtickle",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Mu Sigma",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Fractal",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Sigmoid",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Thoughtworks",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Publicis Sapient",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "EPAM",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "HashedIn",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Kaleyra",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Exotel",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Ozonetel",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Knowlarity",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Scaler",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Gainsight",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Vymo",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Capillary",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Unbxd",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Amagi",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Zeotap",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Icertis",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Druva",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Nutanix",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Sumo Logic",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "ThoughtSpot",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Cohesity",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Rubrik",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Netskope",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Observe.AI",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Draup",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Pocket FM",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Zetwerk",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Rapido",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Practo",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Healthifyme",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Perfios",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Signzy",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "IDfy",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Digio",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Freshdesk",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Payoda",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Ampcus",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Kaar Technologies",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Zuci Systems",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "OptiSol",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Cybage",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Maveric Systems",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "NetApp",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Flex",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Medtronic",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "GE Healthcare",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Philips",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Matrimony.com",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Everstage",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Kaleidofin",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Cyient",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Quest Global",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "LTIMindtree",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Coforge",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Persistent Systems",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Zensar",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Happiest Minds",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Sonata Software",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Birlasoft",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "NIIT",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Mastek",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Genpact",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "WNS",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Concentrix",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Teleperformance",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Firstsource",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Conduent",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Kore.ai",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "NetSuite",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "ServiceNow",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Workday",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Adobe",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Intuit",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "VMware",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Juniper Networks",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Palo Alto Networks",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Fortinet",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Zscaler",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "CrowdStrike",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Okta",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Splunk",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Elastic",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Datadog",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "New Relic",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Dynatrace",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "PagerDuty",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Atlassian",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "GitLab",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "HashiCorp",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "MongoDB",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Snowflake",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Databricks",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Confluent",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Twilio",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Mailchimp",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "HubSpot",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Salesforce",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Intercom",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Gong",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Outreach",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Salesloft",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Apollo.io",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "6sense",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Demandbase",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Clari",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Highspot",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Seismic",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Uberflip",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Qualified",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Wix",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Shopify",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "BigCommerce",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Webflow",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Contentful",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Notion",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Figma",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Canva",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Airtable",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Asana",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "monday.com",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Miro",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Stripe",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Coinbase",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Rippling",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Deel",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Remote.com",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Toast",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Procore",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Autodesk",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "PTC",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Ansys",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Synopsys",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Cadence",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Arista",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Western Digital",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Micron",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Qualcomm",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Intel",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "AMD",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "NVIDIA",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Texas Instruments",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Zilingo",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Tata Elxsi",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Tata Consultancy Services",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Lucas TVS",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Wheels India",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Sanmar",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Carborundum Universal",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Tube Investments",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Amara Raja",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Greaves Cotton",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Hatsun Agro",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "GRT Jewellers",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Naturals",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Sutherland Global",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Chennai Super Kings",
+"city": "Chennai",
+"src": "curated"
+},
+{
+"name": "Robert Bosch",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "KGiSL",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Cheran Systems",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Pricol",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Lakshmi Machine Works",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Elgi Equipments",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Roots Industries",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Shanthi Gears",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "CRI Pumps",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Sakthi Group",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Kumaran Systems",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "InFynd",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Emapta Global",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Soliton Technologies",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Fingent",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "TCS",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "CGI",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "ZF",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Trimble",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Cimpress",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Loyalty Juggernaut",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Excelsoft",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Comcast",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Veeva",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Bosch Global Software",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Ness Digital Engineering",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Bannari Amman",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "City Union Bank",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Tamilnad Mercantile Bank",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Ucal",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Suguna",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Sri Krishna",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "PSG",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Karpagam",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "Rathinam",
+"city": "Coimbatore",
+"src": "curated"
+},
+{
+"name": "ARM InfoTech",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "AskEVA",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Uniforms India",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Muthu marketing",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Appkrafterrz",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Listennr",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "ADYAPAN",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "One of the Group of Colleges in Tamil Nadu",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "STae",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Redington Limited",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Glyxa Foods",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "VoltHyn",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Bizntl",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "RightDirect Growth Consulting Company",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Jgeneration",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "HAUL Material Handling",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Paresha HR Services Private Limited",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "ASTRA Consulting",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "FINEWOOD PRODUCTS LTD",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "DMAIC Academy & Consultancy",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Votch AI",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Anthaathi",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "vBots",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "WPP Media",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Rathinam Global University",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "S V Medical Technologies",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "abcentralised.com",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Regent Biochem",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Vintorex Digital Solutions",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "FACE Prep",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Adspot Advertising",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "ENVIDOX SOLUTIONS",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "EFTTO",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "DROPS CHEMICALS",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Quartrdesign.com",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Codeflix Consultancy Services Pvt Ltd",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "LayArt Academy",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Texila Educare and Healthcare and Technology Enterprise Pvt Ltd",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Marma Fintech",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "NowPurchase",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "YES Germany",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Foodhub",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "MokshaaLLC",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Wenova Brands",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Workafella",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Byepo Technologies",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Linz Technologies",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Xerago",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Matrimony.com Limited",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Veranda RACE",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "TuTr Hyperloop",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "EXL",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Lanstitut",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Nest Builders Inc",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "SmartRun Technologies",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Sharada Estates",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "YNOS Venture Engine",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Eskimo Advertising Factory",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Talentgigs",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Grand Royal Tours P Ltd",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Satori Creatives LLP",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Ciklum India",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "New Royal Builders",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Howdy Chats",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "SurveySparrow",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "ShineUp Business Solutions",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "VADIVAM\u00ae",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Hitachi Energy",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Geysers International",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Twin Health",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "MICROFILT INDIA PVT LTD",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Rocketlane",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "NTT DATA, Inc.",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Innopas",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Vendolite India Private Ltd.",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Bajaj Capital Ltd",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Moring AI",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Aspire Software",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Career Crafterz",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "TAMIZH | \u0ba4\u0bae\u0bbf\u0bb4",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "I P R S",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "A.N.MARKET SOLUTIONS PRIVATE LIMITED",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "PSAFL Speedmark Forwarding Private Limited",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Cotecna",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Lehry Industries Pvt Ltd",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Sheraton Hotels & Resorts",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Jadvix LTD",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Indian Designs Exports Pvt. Ltd.",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Xylem",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Konecranes",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Emerson",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Pnr Enterprises",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "ks enterprises",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Techtinium",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Fully Promoted India",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Courtyard by Marriott",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "5th Avenue",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Novus International, Inc.",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "LLM LOVE LIFE MOMENTS",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Salexi HR Advisory Pvt. Ltd",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "McCain Foods",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Prognova",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Nilaas Infotech",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "upGrad GSP",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "FB Education Services",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "NJK",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Galaxy Inc.",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "TRUEAILAB",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "HiSuccess Consulting Services",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Spendflo",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "SIP Academy India Pvt. Ltd.,",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Stryker",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "SuperBotics MultiTech",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Bayer",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "VANMATHI GROUP OF COMPANIES",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Red Bull",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "4K Sports Infra Private Limited",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "RRAJYOGG Electricals Pvt. Ltd.",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "DBS Bank",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Pureluxe professional",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "The Muthoot Group",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "X -Power Tech",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Jio",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Garrett - Advancing Motion",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "KRK BRICKS",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Tics Consulting and Management",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "DBA tech private limited",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "DMart - Avenue Supermarts Ltd",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Based out of Madurai",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "DharmikVibes | Spirituality, Experience & Wellness",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Haskoning",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Idyaite",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Flowserve Corporation",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "eClerx",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Justdial",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Avantor",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "SkillLabs",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "AHAM GROUP OF COMPANIES",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "IDFC FIRST Bank",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Porter",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Larsen & Toubro",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "MSCI Inc.",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "IKS Health",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Vontier",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Zigsaw",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "ACUMEUS SOLUTIONS",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Alight Solutions",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Staunch HR Services Private Limited",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Accenture in India",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "DATAMARK, Inc.",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "UST",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "U.S. Bank",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Billed Right - an Inc. 5000 company",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "HCLTech",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Prime Video & Amazon MGM Studios",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "DHL",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Medialogic Solutions Pvt Ltd",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Kavi India",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "R1 RCM",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Guidehouse",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Wonder Worth Solutions",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "WhiteSlips Job Management Consultants",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "SitusAMC",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Antal International",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Blue Dart",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "ecH-aaR Manpower Solutions",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Movate",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "ABC - Aditya Birla Money Limited",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Vaagdhara Ventura",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "ABC - Aditya Birla Housing Finance Limited",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "BNP Paribas",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Perfict",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "SVR Robotics",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Beam Craft India Pvt Ltd",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Novartis India",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Credit Saison India",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Sheenlac Paints Limited",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Aditya Birla Capital",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Bunge",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Aditya Birla Sun Life Insurance",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "A.P. Moller - Maersk",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "ISPL SUPPORT SERVICES",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Staples India",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "SBI Card",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Inchcape Shipping Services",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Vodafone Idea Limited",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Bank of America",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "UPS",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "IndiVillage Tech Solutions",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "UltraTech Cement",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "New Horizons",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "AlloyPress",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "1WebWorld",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Samuga",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "ACH Pvt Ltd",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Sylvester Technologies",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "VLAND CONSULTING ENGINEERS INDIA",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Skychrolon Innovations",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Origin Nutrition",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Yubi Markets",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Village Decor",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Thirumalai Engineering Industries",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Confidentiel",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "SKS Veterinary Hospital",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "WishCare",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Mahindra and Mahindra Limited [Automotive and Farm Equipment Business]",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Cloud Prints",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "The Fokxx Company",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Novac Technology Solutions",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Zynith Labs",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "MoveSmart Rentals",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "HID",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "eMICROLABS",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Gnxtace Technologies",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Brite",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Unstract",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Quantcast",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Alation",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "dotSolved Systems Inc.",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Weaver India",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Ecog Core Technologies",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "GrayQuest",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "GoZen",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "NeuZem",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Skylink Fibernet",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Crane Authentication (NXT)",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "VenPep Group",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "AgileEngine",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "ACURA SOLUTIONS LTD",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Orion Innovation",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Astreya",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "RIACT",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "dentsu",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Symbiosis Management Consultants P Limited",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Bracknor Investment Group",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "EY",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Aditi Consulting",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "S PRO HR CONSULTANCY SERVICES",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Nissan Motor Corporation",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Social Beat",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Havas Edge",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Tata Communications",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Newpage Solutions",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Viraaj HR Solutions Private Limited",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "MaxVal Group, Inc.",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Altraize",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "HMH",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Corpay",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "RX Global",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Team Geek Solutions",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "ASSA ABLOY Group",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "NatWest Group",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Flexiple",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "KONE",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "INNOPPL IT SERVICES",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Cartrabbit",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Regami Solutions",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Meyyu\u2019s clothing",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Mold-Masters Limited",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Orange Digital Marketing",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Digisource Solutions (P) Ltd",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "PwC Acceleration Center India",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "SISA",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "VHAN Confiance (OPC) Private Limited",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "First Soft Solutions LLC",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "EasyFix Expert",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "DrPlus Private Limited",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Ford Motor Company",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Cloutgency",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "LexisNexis Risk Solutions",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Royal York Property Management",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "GE Vernova",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Indsafri",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Aurawill",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Poornatha (Business & Leadership Education Company)",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "The Indus Valley",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Golden Opportunities",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "The New Indian Express",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Great Lakes Institute of Management",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "TING",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Clarivate",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "AthloMark",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "ThreatXIntel",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Adishtu_Tec_Lab",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "DigiPlus Agency",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "BLUTYGA",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Luminocore",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "C V Raman Academy",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Super Humans",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Elephant in the Boardroom",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Bookwedgo",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "5 Star Real Estate",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Greatify",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Embee Software",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "vr pharmaceuticals private limited",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "BookingBee.ai",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "REDSTAG LOGISTICS",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Cosmisol Energy",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Garuda Aerospace Limited",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Empire housing and property",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Kickstart Digital",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Langford Staffing",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "SRK SOLUTIONS LIMITED",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Cityinfo Services Pvt. Ltd.",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Royal Land Developers",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "W3Global",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Goed Properties",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Xencia Technology Solutions",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Recruitable",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Prodeets",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Schima Sysnet and Systems",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Valam Solutions",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "KMH Realtor",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "yakkaservices",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "CodeFerme Solutions Pvt. Ltd.,",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Mini India Limited Liability Company",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Sarva Consulting Services",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "FACE Prep Campus",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "GSQUARE REAL ESTATES PRIVATE LIMITED",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Nipro Weitek",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Andromeda Sales & Distribution Pvt Ltd",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "GramPro Business Services Pvt. Ltd.",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Qifaw Technologies Private Limited",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Lead IAS Academy",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "codetalonofficial",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Reliance Infocomm Limited",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "G4S",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Aintiram Web Tech",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "sri Annamalaiyar Jewellery",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "College",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Bramma Clinics",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "VMax Wellness",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "iamneo - An NIIT Venture",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "KD vs KG",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "sarainfotech",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Poshmark",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Spellzee",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "HMCapital (Hedge Matrix Capital Trust) | A SEBI Registered AIF3 Institution.",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "pkkeys",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "TQC Ltd",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "MyCareernet",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Memfill Tech Private Limited",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Padink Engineering",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Rocket India",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "MOUNT ROOFING AND STRUCTURES PVT LTD",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "CarePal Money",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "WaiiPod",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "RapidData",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "techcarrot",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Photon",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Pinnacle Group, Inc.",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "People Prime Worldwide",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Perfint Healthcare Pvt Ltd.",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "PIP Global Safety",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Prose on Pixels",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "PULS Group",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "HuntingCube",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "The ePlane Company",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "JAKSON Group",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Petrofac",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "GlobalLogic",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Big Bang Boom Solutions Private Limited",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "LTM",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Reveille Technologies,Inc",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "RemitBee\u2122",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "FloQ Pumps",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "L & T Case Equipment Private Limited",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Bridgewoods International School",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Baashyaam Constructions",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "CAB Experiences",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Amadora Artisan Ice Cream",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Kalpana Eye Clinic",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Curefit",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Ecube Corporate Solutions Pvt Ltd",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Youth United Council of India",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Jvala Immersive Experience",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Byte-Mentor",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "ZenCure Holistic Studio",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Dr. Mehta's Hospitals",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "FRQ BRO Private Limited (OPPO-Tamilnadu)",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Hilton",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Greif",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "SRM Global Hospitals",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "CampusCrew",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Vamsha Retail Ventures Private Limited",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Thisai",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Aurolab",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Coloplast",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Pfizer",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Roche",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Softview Infotech",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Jeyam and Company",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "CJ PAINTING CONTRACTORS",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Colgate-Palmolive (India) Ltd",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Luxury Personified",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Arrowster",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "ARUNA INDUSTRIAL CORPORATION",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Profitcast Growth Marketing Agency",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Rams Real estates",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Wideflo Innovations Private Limited",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Adani Total Gas",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "TIMAC AGRO India",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Assurify Technology Pvt Ltd",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Tab Infinity",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Fronius India",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Welspun World",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "YES BANK",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "AMW Vacay",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Livspace",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "TekPillar\u00ae",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Fresenius Medical Care",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Classic Marble Company",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "PrivacySEK",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "SaffronStays",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "First Job",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Dozee",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Onwords Automation Private Limited",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Propleaf Realty Tech\u00ae",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Visteon Corporation",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Maitsys",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "An iconic Indian engineering group with distinguished heritage",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "JioStar",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "MTG Learning Media Pvt. Ltd. (MTG Books)",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "WPP Production",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Magma ChargeSpot",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Foxsense Innovations",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "KSB Company",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "IBM",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Microsystems",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "NETGEAR",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Revolut",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Siemens Healthineers",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Strategy",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "ZoomRx",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "SRIVATHSA INDUSTRIES",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Bhaktilok",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Isha Foundation",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "KRZ Technologies",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "WP Rocket",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Optum",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Platform Science",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "CAMS Limited",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Walmart Global Tech India",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Blue Yonder",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "KLA",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Best Of Breed Software Solutions India Pvt Ltd",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "GSPANN Technologies, Inc",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "NKT",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Zazzle Salons",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Trekea Mobile",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Hirezo.co",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "mobi",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "VentraGate",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "SSA SOFTWARE SOLUTIONS",
+"city": "Coimbatore",
+"src": "linkedin"
+},
+{
+"name": "Saasta Software & Services",
+"city": "Tamil Nadu",
+"src": "linkedin"
+},
+{
+"name": "Gen Purple",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Uplers",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Worktual",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Hexnode",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Percona",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Access | Information Management",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Radware",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "PSA BDP",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Chennai Institute of Technology",
+"city": "Chennai",
+"src": "linkedin"
+},
+{
+"name": "Havas Creative Network India",
+"city": "Chennai",
+"src": "linkedin"
+}
+]

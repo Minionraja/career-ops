@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gokula Raja K — Ranked job matches</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#16181d;--mut:#6b7280;--line:#e5e7eb;--acc:#4f46e5}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:18px 24px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+h1{font-size:18px;margin:0 0 2px}.sub{color:var(--mut);font-size:13px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+input,select,button{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:#fff}
+input[type=search]{min-width:240px}button{cursor:pointer}
+main{padding:16px 24px;max-width:1300px;margin:auto}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+th,td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#fafafa;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em;cursor:pointer;white-space:nowrap}
+tr:hover td{background:#fafbff}a{color:var(--acc);text-decoration:none;font-weight:600}a:hover{text-decoration:underline}
+.sc{display:inline-block;min-width:42px;text-align:center;padding:2px 6px;border-radius:10px;font-weight:700;color:#fff}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:9px;background:#eef2ff;color:#3730a3;margin:1px 2px 0 0}
+.tn{background:#dcfce7;color:#166534}.p1{background:#dcfce7;color:#166534}.p2{background:#fef3c7;color:#92400e}.p3{background:#e5e7eb;color:#374151}.co{background:#ede9fe;color:#5b21b6}.mut{color:var(--mut);font-size:12px}
+@media(max-width:800px){.hide{display:none}}
+</style></head><body>
+<header><h1>Ranked job matches for Gokula Raja K</h1>
+<div class="sub" id="sub">Loading…</div>
+<div class="bar">
+<input type="search" id="q" placeholder="Search title, company, skill">
+<select id="tier"><option value="">All priorities</option><option value="1">P1 Chennai + Remote (60+)</option><option value="2">P2 Bengaluru/Hyderabad (60+)</option><option value="3">P3 Other cities</option></select>
+<select id="region"><option value="">All regions</option></select>
+<select id="source"><option value="">All sources</option></select>
+<select id="minscore"><option value="0">Any score</option><option value="60">60+</option><option value="70">70+</option><option value="80">80+</option></select>
+<a href="companies.html" style="align-self:center">Company career pages</a><button id="csv">Download CSV</button></div></header>
+<main><table><thead><tr><th data-k="rank">#</th><th data-k="tier">Priority</th><th data-k="score">Match</th><th data-k="title">Role</th><th data-k="company">Company</th><th data-k="location">Location</th><th class="hide" data-k="posted">Posted</th><th class="hide" data-k="source">Source</th></tr></thead><tbody id="rows"></tbody></table></main>
+<script>
+let all=[],view=[],sortK='rank',asc=true;
+const $=id=>document.getElementById(id);
+const col=s=>s>=75?'#16a34a':s>=62?'#65a30d':s>=50?'#d97706':'#9ca3af';
+const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+fetch('ranked.json').then(r=>r.json()).then(d=>{all=d;
+ for(const k of ['region','source']){[...new Set(d.map(j=>j[k]))].sort().forEach(v=>$(k).add(new Option(v+' ('+d.filter(j=>j[k]==v).length+')',v)))}
+ $('sub').textContent=d.length+' jobs posted in the last 3 weeks. P1 Chennai and remote (score 60+), P2 Bengaluru and Hyderabad (60+), P3 other cities (any score). Ranked by fit with your resume within each priority.';
+ render()});
+function render(){const q=$('q').value.toLowerCase(),r=$('region').value,s=$('source').value,m=+$('minscore').value;
+ view=all.filter(j=>(!$('tier').value||j.tier==$('tier').value)&&(!r||j.region==r)&&(!s||j.source==s)&&j.score>=m&&(!q||(j.title+j.company+j.location+j.matched.join(' ')).toLowerCase().includes(q)));
+ view.sort((a,b)=>{let x=a[sortK],y=b[sortK];return (x>y?1:x<y?-1:0)*(asc?1:-1)});
+ $('rows').innerHTML=view.map(j=>`<tr><td>${j.rank}</td><td><span class="tag p${j.tier}">P${j.tier}</span></td><td><span class="sc" style="background:${col(j.score)}">${j.score}</span></td>
+ <td><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a><div>${j.matched.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}${j.yrs?`<span class="tag">${j.yrs}</span>`:''}</div></td>
+ <td>${esc(j.company)}</td><td>${esc(j.location)}<div><span class="tag ${j.region=='Tamil Nadu'?'tn':''}">${j.region}</span></div></td>
+ <td class="hide">${j.posted}</td><td class="hide"><span class="tag ${j.source.startsWith('Company')?'co':''}">${j.source}</span>${(j.also||[]).length?`<div class="mut">+${j.also.length} more</div>`:''}</td></tr>`).join('');
+ $('sub').dataset.n=view.length}
+['q','tier','region','source','minscore'].forEach(i=>$(i).addEventListener('input',render));
+document.querySelectorAll('th').forEach(th=>th.onclick=()=>{const k=th.dataset.k;asc=sortK==k?!asc:(k=='score'?false:true);sortK=k;render()});
+$('csv').onclick=()=>{const h=['rank','score','title','company','location','region','posted','source','url'];
+ const c=[h.join(',')].concat(view.map(j=>h.map(k=>'"'+String(j[k]??'').replace(/"/g,'""')+'"').join(',')));
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([c.join('\n')],{type:'text/csv'}));a.download='ranked-jobs.csv';a.click()};
+</script></body></html>
