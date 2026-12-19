@@ -22,7 +22,27 @@ import { dataRootGate, refusalPage } from "@/lib/data-root-gate.mjs";
 // was. It is what a local companion client needs: a browser extension calls
 // from a chrome-extension:// origin, which Fetch Metadata always reports as
 // "cross-site", so every one of its requests is refused otherwise.
+function basicAuthRefusal(req: NextRequest): NextResponse | null {
+  const password = process.env.BASIC_AUTH_PASSWORD;
+  if (!password) return null;
+  const user = process.env.BASIC_AUTH_USER || "admin";
+  const header = req.headers.get("authorization") || "";
+  if (header.startsWith("Basic ")) {
+    const decoded = atob(header.slice(6));
+    const i = decoded.indexOf(":");
+    const u = decoded.slice(0, i);
+    const p = decoded.slice(i + 1);
+    if (i >= 0 && u === user && p === password) return null;
+  }
+  return new NextResponse("Authentication required", {
+    status: 401,
+    headers: { "WWW-Authenticate": 'Basic realm="career-ops", charset="UTF-8"' },
+  });
+}
+
 export function proxy(req: NextRequest) {
+  const unauthorized = basicAuthRefusal(req);
+  if (unauthorized) return unauthorized;
   const decision = checkRequest({
     secFetchSite: req.headers.get("sec-fetch-site"),
     origin: req.headers.get("origin"),
